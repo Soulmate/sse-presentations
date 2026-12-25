@@ -20,6 +20,9 @@ Pages must be set to **Settings → Pages → Source: GitHub Actions**.
   Card title, cover photo and logo come from the first frontmatter block of `slides.md` (`title:`, `image:`, `logo:`),
   the date from the folder name (`2025-02-...` → February 2025).
   The look of the index (deck colours, fonts, hero photo `site/hero.jpg`) is edited in `site/index.html` as plain HTML/CSS.
+  Fonts: MuseoModerno (the deck display font) only inside the decks themselves — it stays there to match the source
+  pptx, but the user finds it ugly in headings. The index and any other page around the decks use Source Sans 3
+  (bold for headings), with the deck colours.
 
 Build the whole site locally:
 
